@@ -4,7 +4,7 @@
 
 ## 改良した内容
 
-[LLK/scratch-vm](https://github.com/LLK/scratch-vm) からの改良した内容を以下に挙げます。
+[LLK/scratch-vm](https://github.com/LLK/scratch-vm) から改良した内容を以下に挙げます。
 
  - JavaScriptのライブラリ「Opal」と一緒に使えない問題の修正 ( https://github.com/smalruby/scratch-vm/pull/2 )
  - 拡張機能を有効にしたときに記録される警告ログの抑制 ( https://github.com/smalruby/scratch-vm/pull/3 )
