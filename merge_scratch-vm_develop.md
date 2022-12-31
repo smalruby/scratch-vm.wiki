@@ -59,7 +59,7 @@ $ git commit -m "feat: merged upstream `git log --pretty=format:"%h" -n 1 upstre
 $ git push origin merge/upstream
 ```
 
-https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/scratch/smalruby3-gui の develop ブランチへのPRを作成する。ここで間違って LLK/scratch-gui にPRを作成しないこと。
+https://github.com/<ユーザ名>/scratch-vmにアクセスして、https://github.com/smalruby/scratch-vm の develop ブランチへのPRを作成する。ここで間違って LLK/scratch-gui にPRを作成しないこと。
 
  - タイトル: `feat: merged upstream %upstreamの最終コミットID%`
    - コミットログのまま
