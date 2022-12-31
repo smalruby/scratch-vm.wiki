@@ -70,3 +70,13 @@ slack ( https://smalruby3.slack.com/messages/CAAA9Q9EJ/ )で @kouji に `マー�
 ## マージの注意点
 
 随時追記予定。
+
+## マージ後にやること
+
+マージ後は、 smalruby3-gui の scratch-vm のバージョンを上げてコミットする必要があります。
+
+```
+$ cd /path/to/smalruby3-gui
+$ npm update scratch-vm
+$ git commit -m "feat: bump up scratch-vm"
+```
