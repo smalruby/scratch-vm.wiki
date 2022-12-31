@@ -40,6 +40,14 @@ $ git merge upstream/develop
 
 コンフリクトが解消できたら、 smalruby3-gui を使って動作を確認します。最低限のチェックでOKですので、少し触ってみてエラーがでなければマージします (これまで問題になったことがないため)。
 
+```
+$ cd path/to/scratch-vm
+$ npm install && npm run build && npm link
+$ cd path/to/smalruby3-gui
+$ npm install && npm link scratch-vm
+$ npm start
+```
+
 以上でマージ作業は完了です。
 
 修正内容をGitHubにpushしてPRを作ります。
