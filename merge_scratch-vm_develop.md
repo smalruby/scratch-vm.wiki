@@ -30,10 +30,34 @@ upstream        https://github.com/LLK/scratch-vm.git (push)
 $ git checkout develop
 $ git pull --rebase
 $ git fetch -p upstream
-$ git pull upstream develop
+$ git merge upstream/develop
 ```
 
-ここで、コンフリクトが発生すれば解消します。
+ここで、コンフリクトが発生するので解消します。
+
+- package-lock.json
+  - このファイルそのものは修正しない。packages.json を修正後、 npm install でコンフリクトを解消できる
+
+コンフリクトが解消できたら、 smalruby3-gui を使って動作を確認します。最低限のチェックでOKですので、少し触ってみてエラーがでなければマージします (これまで問題になったことがないため)。
+
+以上でマージ作業は完了です。
+
+修正内容をGitHubにpushしてPRを作ります。
+
+```
+$ git checkout -b merge/upstream
+$ git add .
+$ git commit -m "feat: merged upstream `git log --pretty=format:"%h" -n 1 upstream/develop`"
+$ git push origin merge/upstream
+```
+
+https://github.com/<ユーザ名>/smalruby3-guiにアクセスして、https://github.com/scratch/smalruby3-gui の develop ブランチへのPRを作成する。ここで間違って LLK/scratch-gui にPRを作成しないこと。
+
+ - タイトル: `feat: merged upstream %upstreamの最終コミットID%`
+   - コミットログのまま
+ - 内容: 空でOK。もしコンフリクトを解消するときに重要な修正をした場合は記述すること。
+
+slack ( https://smalruby3.slack.com/messages/CAAA9Q9EJ/ )で @kouji に `マージ依頼: <PRのURL>`　を送る。
 
 ## マージの注意点
 
