@@ -78,5 +78,6 @@ slack ( https://smalruby3.slack.com/messages/CAAA9Q9EJ/ )で @kouji に `マー�
 ```
 $ cd /path/to/smalruby3-gui
 $ npm update scratch-vm
+$ git add .
 $ git commit -m "feat: bump up scratch-vm"
 ```
