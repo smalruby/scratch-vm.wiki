@@ -1,6 +1,6 @@
 # 本家Scratchのdevelopブランチのマージ手順
 
-アップストリーム(https://github.com/LLK/scratch-vm.git )のdevelopブランチをマージする手順を説明します。
+アップストリーム( https://github.com/scratchfoundation/scratch-vm.git )のdevelopブランチをマージする手順を説明します。
 
 おおむね2週間に1回程度行うといいでしょう。
 
@@ -11,7 +11,7 @@
 初めてマージ作業をする場合は以下のコマンドを実行して下さい。
 
 ```
-$ git remote add upstream https://github.com/LLK/scratch-vm.git
+$ git remote add upstream https://github.com/scratchfoundation/scratch-vm.git
 ```
 
 以下のコマンドで、設定を確認することができます。下の2行が表示されていればOKです。
@@ -20,8 +20,8 @@ $ git remote add upstream https://github.com/LLK/scratch-vm.git
 $ git remote -v              
 origin  https://github.com/smalruby/scratch-vm.git (fetch)
 origin  https://github.com/smalruby/scratch-vm.git (push)
-upstream        https://github.com/LLK/scratch-vm.git (fetch)
-upstream        https://github.com/LLK/scratch-vm.git (push)
+upstream        https://github.com/scratchfoundation/scratch-vm.git (fetch)
+upstream        https://github.com/scratchfoundation/scratch-vm.git (push)
 ```
 
 ### マージ方法
