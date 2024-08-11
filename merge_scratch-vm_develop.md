@@ -37,6 +37,9 @@ $ git merge upstream/develop
 
 - package-lock.json
   - このファイルそのものは修正しない。packages.json を修正後、 npm install でコンフリクトを解消できる
+  - このとき npm ci はできない。packages.json が不正なフォーマットであるため。
+- .github/workflows/update-i18n.yml
+  - 削除する
 
 コンフリクトが解消できたら、 smalruby3-gui を使って動作を確認します。最低限のチェックでOKですので、少し触ってみてエラーがでなければマージします (これまで問題になったことがないため)。
 
