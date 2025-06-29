@@ -44,6 +44,7 @@ $ git merge upstream/develop
 コンフリクトが解消できたら、 smalruby3-gui を使って動作を確認します。最低限のチェックでOKですので、少し触ってみてエラーがでなければマージします (これまで問題になったことがないため)。
 
 ```
+(smalruby3-develop の場合は docker compose run --rm gui bash を実行してから、以下のコマンドを実行する)
 $ cd path/to/scratch-vm
 $ npm install && npm run build && npm link
 $ cd path/to/smalruby3-gui
